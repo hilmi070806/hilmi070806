@@ -16,7 +16,7 @@ Pengembangan aplikasi · Basis data · Infrastruktur teknologi
 
 ## Tentang Saya
 
-Mahasiswa semester 5 Teknik Informatika di Institut Teknologi PLN, Jakarta. Saya tertarik pada pengembangan aplikasi, pengelolaan basis data, dan infrastruktur teknologi. Saya membangun aplikasi web, aplikasi Android, dan sistem otomasi berbasis Python, lalu mempelajari DevOps secara bertahap dari dasar.
+Mahasiswa semester 5 Teknik Informatika di Institut Teknologi PLN, Jakarta. Saya tertarik pada pengembangan aplikasi, pengelolaan basis data, dan infrastruktur teknologi. Saya membangun aplikasi web, aplikasi Android,lalu mempelajari DevOps secara bertahap dari dasar.
 
 - Sedang mencari kesempatan **magang** di bidang teknologi informasi
 - Sedang mendalami **Linux, Bash, Docker, dan DevOps**
