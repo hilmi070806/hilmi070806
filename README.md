@@ -16,7 +16,7 @@ Pengembangan aplikasi · Basis data · Infrastruktur teknologi
 
 ## Tentang Saya
 
-Mahasiswa semester 5 Teknik Informatika di Institut Teknologi PLN, Jakarta. Saya tertarik pada pengembangan aplikasi, pengelolaan basis data, dan infrastruktur teknologi. Saya membangun aplikasi web, aplikasi Android,lalu mempelajari DevOps secara bertahap dari dasar.
+Mahasiswa semester 5 Teknik Informatika di Institut Teknologi PLN, Jakarta. Saya tertarik pada pengembangan aplikasi, pengelolaan basis data, dan infrastruktur teknologi. Saya membangun aplikasi web, aplikasi Android, dan sistem otomasi berbasis Python, lalu mempelajari DevOps secara bertahap dari dasar.
 
 - Sedang mencari kesempatan **magang** di bidang teknologi informasi
 - Sedang mendalami **Linux, Bash, Docker, dan DevOps**
@@ -66,16 +66,6 @@ Mahasiswa semester 5 Teknik Informatika di Institut Teknologi PLN, Jakarta. Saya
 | **Telegram Campus Assistant Bot** | Bot Telegram untuk membantu aktivitas mahasiswa di kampus. Bot dan database berjalan sebagai layanan terpisah dengan Docker Compose. | Python, PostgreSQL, Docker Compose |
 | **InternHub** | Aplikasi Android sebagai portofolio persiapan magang, dibangun untuk melatih pengembangan Android tingkat menengah. | Kotlin, Android Studio |
 
----
-
-## Statistik GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hilmi070806&show_icons=true&hide_border=true&theme=default&count_private=true" alt="GitHub stats">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hilmi070806&layout=compact&hide_border=true&theme=default" alt="Top languages">
-
-</div>
 
 ## Mari Terhubung
 
