@@ -63,7 +63,6 @@ Mahasiswa semester 5 Teknik Informatika di Institut Teknologi PLN, Jakarta. Saya
 | Proyek | Deskripsi | Teknologi |
 | :-- | :-- | :-- |
 | **Aplikasi Point of Sale (POS)** | Aplikasi kasir berbasis web dengan manajemen produk, stok, transaksi penjualan, dan pencarian produk melalui pemindaian barcode kamera. | PHP, MySQL, JavaScript, HTML, CSS |
-| **Telegram Campus Assistant Bot** | Bot Telegram untuk membantu aktivitas mahasiswa di kampus. Bot dan database berjalan sebagai layanan terpisah dengan Docker Compose. | Python, PostgreSQL, Docker Compose |
 | **InternHub** | Aplikasi Android sebagai portofolio persiapan magang, dibangun untuk melatih pengembangan Android tingkat menengah. | Kotlin, Android Studio |
 
 
