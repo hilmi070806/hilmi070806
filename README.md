@@ -77,18 +77,6 @@ Mahasiswa semester 5 Teknik Informatika di Institut Teknologi PLN, Jakarta. Saya
 
 </div>
 
----
-
-## Pengalaman Organisasi
-
-- **Panitia Divisi Perlengkapan, LKMM Pra-TD** (2026)
-- **Panitia Divisi Perlengkapan, FUNTASTIC HIMAKA** (2025)
-- **Panitia Divisi Acara, IIF ITPLN** (2025)
-- **Panitia Divisi Perlengkapan, Pagelaran Seni Panggung Gembira** (2024)
-- **Anggota Kepramukaan, Gugus Depan 03.179** (2023 – 2024)
-
----
-
 ## Mari Terhubung
 
 Terbuka untuk diskusi, kolaborasi, dan kesempatan magang.
